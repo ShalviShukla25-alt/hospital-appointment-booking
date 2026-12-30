@@ -103,6 +103,24 @@
       </div>
     </section>
 
+    <section class="section weather-section" id="weather">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">LIVE PUBLIC API</p><h2>Weather before your <em>visit.</em></h2></div>
+          <p>Check the local five-day forecast before travelling to the hospital.</p>
+        </div>
+        <form class="weather-search" id="weather-form">
+          <label for="weather-city">Enter a city</label>
+          <input id="weather-city" name="city" type="text" value="Bhadohi" maxlength="60" placeholder="e.g. Bhadohi" required>
+          <button class="button button-primary" type="submit">Get forecast <span>→</span></button>
+        </form>
+        <p class="weather-message" id="weather-message" role="status" aria-live="polite">Loading weather forecast…</p>
+        <div class="weather-grid" id="weather-grid" aria-live="polite"></div>
+        <button class="weather-retry" id="weather-retry" type="button" hidden>Try again</button>
+        <p class="weather-note">Weather data by Open-Meteo. Forecasts are general information and are not medical advice.</p>
+      </div>
+    </section>
+
     <section class="section doctors-section" id="doctors">
       <div class="container doctor-banner">
         <div><p class="eyebrow">A TEAM YOU CAN TRUST</p><h2>Good health starts with a <em>good team.</em></h2><p>Our medical professionals bring experience, empathy, and dedication to every appointment.</p></div>
@@ -112,6 +130,7 @@
     <section class="about-strip" id="about"><div class="container about-inner"><p><strong>CarePoint Hospital</strong> — Compassionate care. Better health. Brighter tomorrows.</p><a href="#main">Back to top ↑</a></div></section>
   </main>
 
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
   <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark">+</span>care<span>point</span></a><p>© <span id="year"></span> CarePoint Hospital. Demo project for learning purposes.</p><a href="#booking">Book a visit ↗</a></div></footer>
   <script src="script.js"></script>
 </body>
